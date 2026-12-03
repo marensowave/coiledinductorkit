@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 void power_of_two() {
     unsigned int n = 64u;
     bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
@@ -29,17 +20,16 @@ void midpoint_value() {
 }
 
 extern "C" int gentle_compass();
-extern "C" void sable_bridge();
-extern "C" void brisk_grove();
-extern "C" void lunar_orbit();
+extern "C" void brisk_bridge();
+extern "C" void ivory_signal();
+extern "C" void amber_lantern();
 
 int main() {
-    divisor_count();
     power_of_two();
     text_length();
     midpoint_value();
-    sable_bridge();
-    brisk_grove();
-    lunar_orbit();
+    brisk_bridge();
+    ivory_signal();
+    amber_lantern();
     return gentle_compass();
 }
